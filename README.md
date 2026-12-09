@@ -27,6 +27,11 @@ Compute and verify hashes for files, folders, and text. **Zero dependencies** �
 - **Save** results as `.sha256`, `.json`, `.csv`, or `.txt`
 - Dark themed (matches DZ Vault style)
 
+## Version History
+
+- **v1.1.0** — Folder mode, Treeview, Save, Copy All, Progress bar
+- **v1.0.0** — Initial release (CLI + basic GUI)
+
 ## Installation
 
 ```bash
