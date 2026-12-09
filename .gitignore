@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.exe
+build/
+dist/
+*.spec
+.venv/
+.vscode/
+.DS_Store
+Thumbs.db
