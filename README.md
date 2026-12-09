@@ -4,18 +4,28 @@
 
 ![Python](https://img.shields.io/badge/python-3.8%2B-blue?style=for-the-badge)
 ![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-1.1.0-d4af37?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/platform-Windows-lightgrey?style=for-the-badge)
 
-Compute and verify hashes for files and text. **Zero dependencies** — Python standard library only.
+Compute and verify hashes for files, folders, and text. **Zero dependencies** — Python standard library only.
 
 ## Features
 
+### CLI
 - **10 algorithms**: MD5, SHA1, SHA224, SHA256, SHA384, SHA512, SHA3-256, SHA3-512, BLAKE2b, BLAKE2s
-- **CLI + GUI** — Terminal for scripting, Tkinter for humans
 - **HMAC support** — authenticated hashing with a key
 - **Benchmark mode** — compare algorithm speeds
-- **JSON output** — for scripting integration
+- **JSON / CSV / quiet** output
 - **Large files** — streams in 64 KB chunks (memory-safe)
+
+### GUI
+- **File / Folder / Text** modes
+- **Recursive folder scanning** with results table
+- **Progress bar** during computation
+- **Copy / Copy All** to clipboard
+- **Compare** against expected hash (MATCH / MISMATCH)
+- **Save** results as `.sha256`, `.json`, `.csv`, or `.txt`
+- Dark themed (matches DZ Vault style)
 
 ## Installation
 
@@ -29,20 +39,11 @@ No `pip install` required.
 ## CLI Usage
 
 ```bash
-# SHA256 of a file (default)
-python hashtool.py setup.exe
-
-# MD5
-python hashtool.py setup.exe -a md5
-
-# Hash text
-python hashtool.py -t "hello world"
-
-# Verify a download
-python hashtool.py ubuntu.iso -c "a1b2c3..."
-
-# Benchmark
-python hashtool.py --benchmark
+python hashtool.py setup.exe                    # SHA256 (default)
+python hashtool.py setup.exe -a md5             # MD5
+python hashtool.py -t "hello world"             # hash text
+python hashtool.py ubuntu.iso -c "a1b2c3..."    # verify download
+python hashtool.py --benchmark                  # speed test
 ```
 
 ## GUI Usage
@@ -51,7 +52,7 @@ python hashtool.py --benchmark
 python hashtool_gui.py
 ```
 
-Dark-themed window with file picker, algorithm selector, one-click copy, and compare.
+Switch between **File / Folder / Text** modes, pick an algorithm, and click **Compute**.
 
 ## Author
 
